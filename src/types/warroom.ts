@@ -8,7 +8,13 @@ export type ChangeType = '不變' | '基本面資料變化' | '因規則修正';
 
 export type QualityStatus = 'pass' | 'warn' | 'veto' | 'na';
 
-export type TabKey = 'overview' | 'cake' | 'dual_track' | 'baseline' | 'checkpoints';
+export type TabKey =
+  | 'warroom'
+  | 'overview'
+  | 'cake'
+  | 'dual_track'
+  | 'baseline'
+  | 'checkpoints';
 
 export interface RegimeLights {
   exceed: number;

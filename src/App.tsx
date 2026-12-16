@@ -5,6 +5,7 @@ import {
   Compass,
   Download,
   Layers,
+  LayoutDashboard,
   ListChecks,
   RefreshCw,
   ShieldAlert,
@@ -20,6 +21,7 @@ import type {
   WarRoomDataset,
 } from './types/warroom';
 import { exportPeriodDualTrackCsv } from './utils/csv';
+import WarRoomHomeTab from './components/WarRoomHomeTab';
 import OverviewTab from './components/OverviewTab';
 import CakeTab from './components/CakeTab';
 import DualTrackTab from './components/DualTrackTab';
@@ -27,6 +29,7 @@ import BaselineTab from './components/BaselineTab';
 import CheckpointsTab from './components/CheckpointsTab';
 
 const TABS: { key: TabKey; label: string; icon: typeof Compass }[] = [
+  { key: 'warroom', label: '戰情室首頁', icon: LayoutDashboard },
   { key: 'overview', label: '總覽與體制羅盤', icon: Compass },
   { key: 'cake', label: '五層蛋糕財務', icon: Layers },
   { key: 'dual_track', label: '雙軌監測（13列）', icon: ListChecks },
@@ -46,7 +49,7 @@ export default function App() {
   const [data, setData] = useState<WarRoomDataset | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
-  const [activeTab, setActiveTab] = useState<TabKey>('overview');
+  const [activeTab, setActiveTab] = useState<TabKey>('warroom');
   const [selectedPeriodKey, setSelectedPeriodKey] = useState<string>('');
 
   useEffect(() => {
@@ -224,6 +227,20 @@ export default function App() {
 
       {/* Main Content Container */}
       <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 lg:px-8">
+        {activeTab === 'warroom' && (
+          <WarRoomHomeTab
+            period={selectedPeriod}
+            isLatest={isLatest}
+            latestPeriodKey={latestPeriodKey}
+            dualTrackRows={data.dualTrack}
+            cake={data.cake}
+            baselineRows={data.baseline}
+            checkpoints={data.checkpoints}
+            sources={data.sources}
+            onNavigateTab={setActiveTab}
+          />
+        )}
+
         {activeTab === 'overview' && (
           <OverviewTab
             key={selectedPeriod.key}
