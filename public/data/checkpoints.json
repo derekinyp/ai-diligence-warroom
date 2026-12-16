@@ -1,0 +1,101 @@
+[
+  {
+    "id": "cp-2026-11-23-kr-semi",
+    "date": "2026-11-23",
+    "event": "韓國 11/1–20 半導體出口（關稅廳）",
+    "layer": "L4 / 記錄",
+    "category": "主鏈",
+    "falsificationCondition": "依 v2.2 Q5 只記錄不入尺；若年增率斷崖式轉負則觸發右軌記憶體需求重評",
+    "status": "已開獎",
+    "outcome": "已開獎（年增 +294.4%，未觸發打臉）",
+    "triggeredFalsification": false
+  },
+  {
+    "id": "cp-2026-11-25-eia-brent",
+    "date": "2026-11-25",
+    "event": "EIA 週度 Brent 原油",
+    "layer": "外生｜能源",
+    "category": "外生",
+    "falsificationCondition": "油價急升突破通膨警戒線引發聯準會二次緊縮預期 → 利率／能源檢討",
+    "status": "已開獎",
+    "outcome": "已開獎（未觸發打臉）",
+    "triggeredFalsification": false
+  },
+  {
+    "id": "cp-2026-12-10-tsmc-nov",
+    "date": "2026-12-10",
+    "event": "台積電 11 月合併營收",
+    "layer": "L6 / L2",
+    "category": "主鏈",
+    "falsificationCondition": "月減 >5% 且年增 <25% → L6 檢討",
+    "status": "已開獎",
+    "outcome": "已開獎（5,619.1 億、月減 4.3%、年增 63.5%，未觸發打臉）",
+    "triggeredFalsification": false
+  },
+  {
+    "id": "cp-2026-12-10-fomc",
+    "date": "2026-12-10 03:00",
+    "event": "美國 FOMC 12 月利率決議",
+    "layer": "外生｜利率",
+    "category": "外生",
+    "falsificationCondition": "升息 50bp 或點陣圖中值 >4.35% → 利率轉偏離",
+    "status": "已開獎",
+    "outcome": "已開獎（升息 25bp；2026 中值 4.1% 符合；2027 跳升至 4.6% 雷達紅燈）",
+    "triggeredFalsification": false
+  },
+  {
+    "id": "cp-2026-12-15-orcl-q2",
+    "date": "2026-12-15",
+    "event": "Oracle FY27 Q2 財報",
+    "layer": "L2",
+    "category": "主鏈",
+    "falsificationCondition": "下修 CapEx 指引 → L2 偏離；同步重算 L2 對帳",
+    "status": "待開獎",
+    "outcome": "待開獎（高度聚焦負 FCF、高息發債成本與 OpenAI 合約進度）",
+    "triggeredFalsification": false
+  },
+  {
+    "id": "cp-2026-12-15-bis-global",
+    "date": "2026-12-15",
+    "event": "BIS 全球量子與半導體出口許可新規生效",
+    "layer": "外生｜管制 / L7a",
+    "category": "外生",
+    "falsificationCondition": "擴大至實質阻斷盟友設備或 EDA 服務 → 管制與 L7a 檢討",
+    "status": "待開獎",
+    "outcome": "待開獎（新增 4 個 ECCN，追蹤盟友豁免細則與執法強度）",
+    "triggeredFalsification": false
+  },
+  {
+    "id": "cp-2026-12-18-mu-q1",
+    "date": "2026-12-18",
+    "event": "美光 FY26 Q1 財報",
+    "layer": "L4",
+    "category": "主鏈",
+    "falsificationCondition": "合約價轉跌或庫存回升逾 4 週 → L4 偏離",
+    "status": "待開獎",
+    "outcome": "待開獎（驗證 HBM 報價與 NAND 景氣是否背離）",
+    "triggeredFalsification": false
+  },
+  {
+    "id": "cp-2026-12-18-seaj-nov",
+    "date": "2026-12-18 14:40",
+    "event": "SEAJ 11 月度設備銷售額",
+    "layer": "L7a",
+    "category": "主鏈",
+    "falsificationCondition": "3MMA 年增率轉負 → L7a 偏離",
+    "status": "待開獎",
+    "outcome": "待開獎（前值 10 月 3MMA 年增 +44.6%）",
+    "triggeredFalsification": false
+  },
+  {
+    "id": "cp-2027-02-nvda-q4",
+    "date": "2027-02 下旬",
+    "event": "NVIDIA FY27 Q4 財報",
+    "layer": "L3",
+    "category": "主鏈",
+    "falsificationCondition": "實際 GAAP 毛利率 <72% → L3 偏離訊號成立",
+    "status": "待開獎",
+    "outcome": "待開獎（同步追蹤內控改善進度與台灣出貨合規審查結果）",
+    "triggeredFalsification": false
+  }
+]

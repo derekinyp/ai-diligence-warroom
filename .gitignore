@@ -1,0 +1,21 @@
+# Dependencies & builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Raw official primary-source cache (uploaded as 90-day GitHub Artifact only, never committed)
+raw_cache/
+
+# OS & editor artifacts
+.DS_Store
+.vscode/
+.idea/
+*.log
